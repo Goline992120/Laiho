@@ -1,0 +1,17 @@
+{
+  "name": "ANHTRAI SHIP — Lái xe hộ 24/7",
+  "short_name": "ANHTRAI SHIP",
+  "description": "Dịch vụ Lái xe hộ 24/7 Ô tô & Xe máy tại Rạch Giá, An Giang / Kiên Giang & Miền Tây.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070b06",
+  "theme_color": "#070b06",
+  "icons": [
+    {
+      "src": "/assets/aistudio/anhtrai_ship_logo_black_green_cutout_d48bbfd4.png",
+      "sizes": "192x192 512x512 1600x1600",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

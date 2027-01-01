@@ -1,0 +1,6 @@
+{
+  "name": "ANHTRAISHIP",
+  "description": "ANHTRAI SHIP — Lái xe hộ 24/7 Ô tô & Xe máy tại Rạch Giá, An Giang / Kiên Giang & Miền Tây. Có mặt sau 10 phút, bảng giá minh bạch.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

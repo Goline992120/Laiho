@@ -1,0 +1,17 @@
+{
+  "name": "Lái xe hộ 24/7",
+  "short_name": "Lái xe hộ 24/7",
+  "description": "Dịch vụ Lái xe hộ 24/7 Ô tô & Xe máy tại Rạch Giá, An Giang / Kiên Giang & Miền Tây.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070b06",
+  "theme_color": "#070b06",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon",
+      "purpose": "any"
+    }
+  ]
+}

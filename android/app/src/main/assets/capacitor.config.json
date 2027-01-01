@@ -1,0 +1,16 @@
+{
+	"appId": "vn.anhtraiship.app",
+	"appName": "ANHTRAI SHIP",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https",
+		"iosScheme": "capacitor"
+	},
+	"android": {
+		"backgroundColor": "#070b06"
+	},
+	"ios": {
+		"backgroundColor": "#070b06",
+		"contentInset": "always"
+	}
+}
